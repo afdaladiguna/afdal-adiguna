@@ -19,7 +19,7 @@ func main() {
 	routes.SetupRoutes(r, h)
 
 	// Start server
-	log.Println("🚀 Server starting on http://localhost:8080")
+	log.Println("🚀 Server sasdastarting on http://localhost:8080")
 	if err := r.Run(":8080"); err != nil {
 		log.Fatalf("Failed to start server: %v", err)
 	}
